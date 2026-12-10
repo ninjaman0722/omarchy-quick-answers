@@ -14,9 +14,8 @@ QtObject {
   // Current UTC offsets for the zones Engine.js knows, read from the system's
   // tzdata so daylight saving is always right. One bash process, no forks:
   // printf's %(...)T honours a per-command TZ. Prints "<id> <+hhmm> <ABBR>".
-  // Fetched when the provider loads, then again when a question comes in and
-  // the last read is ten minutes old; nothing runs while the menu is closed.
-  // answer() reads zones, so the card updates when they arrive.
+  // Read when the menu opens, at most every ten minutes; nothing runs while
+  // it's closed. answer() reads zones, so the card updates when they arrive.
   property var zones: ({})
   property real zonesAt: 0
 
@@ -34,7 +33,8 @@ QtObject {
     }
   }
 
-  Component.onCompleted: refreshZones()
+  // Called by the menu as it shows.
+  function menuOpened() { refreshZones() }
 
   function refreshZones() {
     if (zoneProc.running || Date.now() - zonesAt < 600000) return
@@ -57,7 +57,6 @@ QtObject {
   }
 
   function answer(query) {
-    if (Date.now() - zonesAt >= 600000) Qt.callLater(refreshZones)
     var a = Engine.answer(query, new Date(), root.zones)
     // Plain arithmetic is the menu's own.
     if (!a || (a.kind === "number" && !a.unit)) return null

@@ -7,7 +7,7 @@ Unit conversions, date math, time zones and colors in the Omarchy menu's answer 
 - Time zones: `time in tokyo`, `3pm london in tokyo`, `9am est in my time`
 - Colors: `#ff8800` (rgb and hsl, with a swatch)
 
-Tab or Ctrl+Enter copies the answer. Everything is computed locally and nothing touches the network. Time zones read each zone's current offset from the system's tzdata with one `bash` `printf` call when the plugin loads, and again at most every ten minutes while you're asking questions, so daylight saving is always right. A clock or a countdown keeps up while it's on screen.
+Tab or Ctrl+Enter copies the answer. Everything is computed locally and nothing touches the network. Time zones read each zone's current offset from the system's tzdata with one `bash` `printf` call when the menu opens, at most every ten minutes, so daylight saving is always right. Nothing runs while the menu is closed. A clock or a countdown keeps up while it's on screen.
 
 ## Requires
 
