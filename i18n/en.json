@@ -1,0 +1,35 @@
+{
+  "days": {
+    "one": "%1 day",
+    "other": "%1 days"
+  },
+  "weeks": {
+    "one": "%1 week",
+    "other": "%1 weeks"
+  },
+  "hours": {
+    "one": "%1 hour",
+    "other": "%1 hours"
+  },
+  "minutes": "%1 min",
+  "hoursAndMinutes": "%1 %2",
+  "weeksAndDays": "%1, %2",
+  "dateAndSpan": "%1  ·  %2",
+  "inDays": "in %1",
+  "daysAgo": "%1 ago",
+  "today": "Today",
+  "nextDay": "%1 (next day)",
+  "previousDay": "%1 (day before)",
+  "zoneWithAbbr": "%1 (%2)",
+  "yourTime": "Your time (%1)",
+  "sameTime": "Same time",
+  "ahead": "%1 ahead of %2",
+  "behind": "%1 behind %2",
+  "aheadOfYou": "%1 ahead of you",
+  "behindYou": "%1 behind you",
+  "hint.any": "Units, dates, time zones, colors…",
+  "hint.unit": "Convert to… (km, lb, °C, cups)",
+  "hint.place": "A city, country or time zone…",
+  "hint.date": "A date, weekday or holiday…",
+  "hint.color": "A hex color like #ff8800…"
+}

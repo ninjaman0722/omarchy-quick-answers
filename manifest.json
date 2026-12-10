@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "ninjaman0722.quick-answers",
+  "name": "Quick answers",
+  "version": "1.0.0",
+  "author": "ninjaman0722",
+  "license": "MIT",
+  "description": "Unit conversions, dates, time zones and colors in the menu's answer card",
+  "kinds": [
+    "answers"
+  ],
+  "entryPoints": {
+    "answers": "Answers.qml"
+  }
+}
